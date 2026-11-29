@@ -22,7 +22,7 @@ Inventario de insumos con List, Set, Map, Comparator y Deque para el tema Banana
 ## Estructura
 - `ItemInventario.java` - Record inmutable con los campos del inventario
 - `Inventario.java` - Lógica de colecciones (ArrayList, TreeSet, TreeMap, ArrayDeque)
-- `DemoTaller7.java` - Demostración por consola con datos de BananaLog
+- `DemoTaller7.java` - Demostración por consola con datos de BananaLog.
 
 ## Tipos de producto
 - LoteBanano
