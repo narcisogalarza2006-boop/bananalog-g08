@@ -1,4 +1,5 @@
-# BananaLog G08 - Taller 7: Java Collections Framework
+# BananaLog G08 - Taller 7: Java Collections Framework.
+
 
 Proyecto integrador AgroTech - Universidad Agraria del Ecuador
 
