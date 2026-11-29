@@ -1,5 +1,9 @@
 # BananaLog G08 - Taller 7: Java Collections Framework.
 
+Alumnos del grupo 08
+Verónica Anchundia 
+Brithany Rivera
+Narciso Galarza 
 
 Proyecto integrador AgroTech - Universidad Agraria del Ecuador
 
