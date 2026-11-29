@@ -13,6 +13,7 @@ Alfonso Olvera
 Michael Caicedo 
 
 Proyecto integrador AgroTech - Universidad Agraria del Ecuador
+En Java con sus estructuras y funciones 
 
 ## Descripción
 Inventario de insumos con List, Set, Map, Comparator y Deque para el tema BananaLog.
